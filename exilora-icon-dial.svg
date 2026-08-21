@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512" role="img">
+<title>Exilora app icon</title>
+<desc>The dial O from the Exilora wordmark, in white with a brass arc, on an ink rounded square.</desc>
+<defs>
+<g id="dial" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round">
+<path d="M25 0A25 25 0 1 1 0 -25"/>
+</g>
+<g id="dialb" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round">
+<path d="M0 -31A31 31 0 0 1 31 0"/>
+</g>
+</defs>
+<rect x="0" y="0" width="512" height="512" rx="112" fill="#131A2B"/>
+<use xlink:href="#dial" href="#dial" transform="translate(254,258) scale(4.6)" color="#FFFFFF"/>
+<use xlink:href="#dialb" href="#dialb" transform="translate(254,258) scale(4.6)" color="#B98A2B"/>
+</svg>

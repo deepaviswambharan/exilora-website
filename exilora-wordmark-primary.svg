@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="452" height="86" viewBox="0 0 452 86" role="img">
+<title>Exilora wordmark</title>
+<desc>Custom monoline EXILORA wordmark with the O drawn as a calibration dial and an offset brass arc.</desc>
+<defs>
+<g id="wm" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 6V58"/>
+<path d="M6 6H42"/>
+<path d="M6 32H36"/>
+<path d="M6 58H42"/>
+<path d="M72 6L108 58"/>
+<path d="M108 6L72 58"/>
+<path d="M138 6V58"/>
+<path d="M168 6V58"/>
+<path d="M168 58H204"/>
+<path d="M279 32A25 25 0 1 1 254 7"/>
+<path d="M316 6V58"/>
+<path d="M316 6H336A13 13 0 0 1 336 32H316"/>
+<path d="M336 32L356 58"/>
+<path d="M386 58L406 6L426 58"/>
+<path d="M394 40H418"/>
+</g>
+<g id="wmb" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round">
+<path d="M254 1A31 31 0 0 1 285 32"/>
+</g>
+</defs>
+<use xlink:href="#wm" href="#wm" transform="translate(10,11)" color="#131A2B"/>
+<use xlink:href="#wmb" href="#wmb" transform="translate(10,11)" color="#B98A2B"/>
+</svg>
